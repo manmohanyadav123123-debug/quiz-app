@@ -1,2 +1,2 @@
-# quiz-apppp
-this is a quiz a
+# quiz-app
+this is a quiz app.
